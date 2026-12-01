@@ -35,6 +35,9 @@ def page(path,name,description,body,extra=None,noindex=False,case=''):
     html,seo_title,seo_desc=enrich(html,path)
     if seo_title:name=seo_title
     if seo_desc:description=seo_desc
+    if path=='/':
+        html=html.replace('</head>','<link rel="stylesheet" href="/assets/home-hero.css?v=20261130"></head>')
+        html=html.replace(cta('Hablemos de tu proyecto','mobile'),link('https://meetings.hubspot.com/lilianaferro7/mood-agency','Agenda tu diagnóstico','btn','data-cta="diagnostic-mobile"'))
     write(dest,html)
     if not noindex:pages.append({'path':path,'title':name,'description':description})
 
@@ -83,7 +86,7 @@ def ai_section(s):
 
 def servicecard(s,i):return f'<a class="card service-card" href="/servicios/{s["slug"]}/"><p class="number">0{i+1}</p><h3>{e(s["title"])}</h3><p>{e(s["desc"].split(". ")[0])}.</p><span>Conoce el servicio →</span></a>'
 
-hero='<section class="hero"><div class="wrap"><p class="eyebrow">Marketing, automatización e IA · Ciudad de México</p><h1>Más oportunidades.<br><span class="accent">Menos fricción.</span></h1><div class="two"><p class="lede">Integramos inteligencia artificial, tecnología y estrategia en todos nuestros servicios para ayudarte a atraer clientes, mejorar experiencias y simplificar tu operación.</p><div class="actions">'+cta()+link('/casos/','Ver casos de éxito','btn secondary')+'</div></div></div></section>'
+hero="<section class=\"hero home-hero\"><div class=\"wrap\"><p class=\"eyebrow\">Marketing, ventas e IA para tu empresa</p><h1>No basta con atraer prospectos.<br/><span class=\"accent\">Hay que convertirlos en clientes.</span></h1><div class=\"two\"><p class=\"lede\">Integramos estrategia de marketing, tecnología e inteligencia artificial para que tu empresa genere oportunidades de venta, mejore su seguimiento comercial y reduzca tareas repetitivas.</p><div class=\"hero-conversion\"><div class=\"actions\"><a class=\"btn\" data-cta=\"diagnostic\" href=\"https://meetings.hubspot.com/lilianaferro7/mood-agency\">Agenda tu diagnóstico</a><a class=\"btn secondary\" href=\"/casos/\">Ver casos de éxito</a></div><p class=\"hero-note\">Sesión de descubrimiento sin costo · Identificamos oportunidades y prioridades para tu empresa.</p></div></div></div></section>"
 proof=section('<div class="proof"><div><strong>11</strong><span>casos publicados</span></div><div><strong>Marketing + tecnología</strong><span>Una estrategia conectada con la ejecución</span></div></div>')
 home=hero+proof+section('<p class="eyebrow">Casos de éxito</p><h2>Proyectos <span class="muted">destacados</span></h2><div class="grid">'+''.join(casecard(c) for c in [CASES[0],CASES[4],CASES[5]])+'</div><p style="margin-top:36px">'+link('/casos/','Explorar los 11 casos','btn secondary')+'</p>')+section('<p class="eyebrow">Lo que impulsamos</p><h2>Servicios con IA y tecnología</h2><div class="grid">'+''.join(servicecard(s,i) for i,s in enumerate(SERVICES))+'</div>','panel')+section('<div class="two"><div><p class="eyebrow">De la idea a la ejecución</p><h2>Cómo trabajamos</h2></div>'+PROCESS+'</div>')+section('<h2>Antes de empezar</h2>'+faq(GENERAL_FAQ))
 page('/','Marketing, automatización e IA en CDMX','Mood Agency: estrategia de marketing, desarrollo web, automatización e inteligencia artificial para empresas de servicios, ecommerce y marcas digitales.',home,[{'@type':'FAQPage','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in GENERAL_FAQ]}])

@@ -26,6 +26,8 @@ META = {
  '/blog/ia-marketing-supervision-humana/': ('IA en marketing con supervisión humana', 'Diseña un piloto de IA para marketing: elige una tarea, protege la información y evalúa sus resultados con criterios claros y supervisión humana.'),
  '/blog/contenido-util-para-personas-y-buscadores/': ('Contenido útil para SEO y respuestas con IA', 'Crea contenido que responda preguntas reales con evidencia, contexto y fuentes. Guía editorial para personas, buscadores y experiencias con IA.'),
  '/blog/web-que-convierte-sin-friccion/': ('Cómo mejorar el contacto desde tu web', 'Revisa propuesta de valor, navegación, pruebas y formularios para facilitar el contacto. Aprende a detectar fricciones antes de añadir más efectos.'),
+ '/autora/liliana-ferro/': ('Liliana Ferro', 'Liliana Ferro es directora de Mood Agency. Tiene más de 15 años en SEO, imparte el curso «IA en Marketing Digital y Negocios» en Miami Ads School y tiene experiencia con más de 100 agentes de IA.'),
+ '/politica-editorial/': ('Política editorial', 'Quién escribe y revisa el blog de Mood Agency, cómo se citan las cifras, cómo se usa la inteligencia artificial y cómo se corrigen los artículos.'),
 }
 # Keep service metadata aligned with the IA offer.
 AI_SERVICES=json.loads((ROOT/'src/service-ai.json').read_text(encoding='utf-8'))

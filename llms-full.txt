@@ -328,9 +328,9 @@ Data de compra: Procesamos datos de compra (género, edad, ticket medio) para de
 
 - [Cómo calificar leads B2B con IA](https://mood-agency.com/blog/como-calificar-leads-b2b/): Cuatro criterios para saber si un lead vale la pena, una tabla de puntos lista para usar y cómo la IA ayuda a aplicarla.
 
-- [IA para vendedores industriales: 10 usos que ahorran tiempo](https://mood-agency.com/blog/ia-para-vendedores-industriales/): Diez tareas en las que la IA puede ayudar a vendedores industriales: preparar reuniones, redactar borradores, resumir notas y organizar el seguimiento.
+- [IA para vendedores que visitan clientes: 10 usos que ahorran tiempo](https://mood-agency.com/blog/ia-para-vendedores-industriales/): Diez tareas en las que la IA puede ayudar a vendedores industriales: preparar reuniones, redactar borradores, resumir notas y organizar el seguimiento.
 
-- [Qué CRM le conviene a una empresa industrial](https://mood-agency.com/blog/crm-para-empresa-industrial/): Cómo elegir un CRM para ventas industriales, las cinco cosas que sí debe hacer y cómo lograr que los vendedores lo llenen.
+- [Qué CRM le conviene a una empresa que vende por cotización](https://mood-agency.com/blog/crm-para-empresa-industrial/): Cómo elegir un CRM para ventas industriales, las cinco cosas que sí debe hacer y cómo lograr que los vendedores lo llenen.
 
 - [Landing que entrevista: de visita a conversación con IA](https://mood-agency.com/blog/landing-conversacional-con-ia/): Qué es una landing que entrevista al visitante, en qué se diferencia de un formulario y de un chatbot, y cómo saber si le sirve a tu empresa.
 

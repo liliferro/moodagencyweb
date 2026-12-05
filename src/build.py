@@ -134,13 +134,14 @@ page('/terminos/','Términos de uso','Condiciones informativas de uso de mood-ag
 
 # Full articles are authored in a separate, versioned content file.
 articles=json.loads((ROOT/'src/articles.json').read_text(encoding='utf-8'))
-def articlecard(a):return f'<a class="card service-card" href="/blog/{a["slug"]}/"><p class="eyebrow">{e(a["category"])}</p><h3>{e(a["title"])}</h3><p>{e(a["summary"])}</p><span>Leer guía →</span></a>'
+def article_lede(a):return a.get('lede') or a['summary']
+def articlecard(a):return f'<a class="card service-card" href="/blog/{a["slug"]}/"><p class="eyebrow">{e(a["category"])}</p><h3>{e(a["title"])}</h3><p>{e(article_lede(a))}</p><span>Leer guía →</span></a>'
 page('/blog/','Guías de marketing, automatización e IA','Guías prácticas de Mood Agency sobre medición, SEO, contenidos, automatización, inteligencia artificial y conversión.',title('Ideas para<br><span class="accent">hacer mejor.</span>','Guías prácticas para tomar decisiones de marketing y tecnología con criterios claros.')+section('<div class="grid">'+''.join(articlecard(a)for a in articles)+'</div>'))
 for a in articles:
     if a['slug'] in ['contenido-util-para-personas-y-buscadores','seo-tecnico-web-indexable','ia-marketing-supervision-humana']:
         a['body'] += '<aside class="service-card"><h2>Trabaja la visibilidad de tu empresa con Mood</h2><p>Conectamos SEO, contenido B2B y medición de presencia en respuestas de IA con un alcance definido para tu negocio.</p>'+link('/servicios/posicionamiento-geo/','Conoce el servicio de posicionamiento GEO','btn secondary','data-cta="article-geo"')+'</aside>'
     sources='<h2>Fuentes y lecturas</h2><ul class="sources">'+''.join(f'<li><a href="{e(s[1])}" rel="noopener noreferrer" target="_blank">{e(s[0])}</a></li>'for s in a['sources'])+'</ul><p class="note">Fuentes consultadas el 13 de noviembre de 2026. Los ejemplos son orientativos y no representan resultados de clientes.</p>'
-    body=title(e(a['title']),a['summary'],a['category'],link('/blog/','Blog'))+section('<article class="narrow prose"><p class="muted">Por <a href="/nosotros/">Mood Agency</a> · <time datetime="2026-11-13">13 de noviembre de 2026</time></p>'+a['body']+sources+'</article>')+section('<h2>Llévalo a tu negocio</h2>'+link('https://wa.me/525573513896','Conversemos sobre tu proyecto','btn','data-cta="article" target="_blank" rel="noopener noreferrer"'))
+    body=title(e(a['title']),article_lede(a),a['category'],link('/blog/','Blog'))+section('<article class="narrow prose"><p class="muted">Por <a href="/nosotros/">Mood Agency</a> · <time datetime="2026-11-13">13 de noviembre de 2026</time></p>'+a['body']+sources+'</article>')+section('<h2>Llévalo a tu negocio</h2>'+link('https://wa.me/525573513896','Conversemos sobre tu proyecto','btn','data-cta="article" target="_blank" rel="noopener noreferrer"'))
     page('/blog/'+a['slug']+'/',a['title'],a['summary'],body,[{'@type':'Article','headline':a['title'],'description':a['summary'],'datePublished':DATE,'dateModified':DATE,'author':{'@id':BASE+'/#organization'},'publisher':{'@id':BASE+'/#organization'},'mainEntityOfPage':BASE+'/blog/'+a['slug']+'/','image':BASE+'/assets/social.jpg'}])
 
 write('robots.txt','User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /docs/\n\nSitemap: '+BASE+'/sitemap.xml\n')

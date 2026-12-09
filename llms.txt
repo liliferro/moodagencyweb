@@ -73,7 +73,6 @@ Dirección: Avenida Río San Joaquín 498, CDMX, México.
 
 - [Cómo medir leads y oportunidades comerciales](https://mood-agency.com/blog/medir-leads-sin-confundir-clics-con-clientes/): Distingue clics, contactos y oportunidades con un embudo medible. Aprende qué eventos comprobar y cómo conectar la medición con el seguimiento comercial.
 
-- [Cómo automatizar el seguimiento comercial](https://mood-agency.com/blog/automatizar-seguimiento-comercial/): Define el primer flujo entre formulario y CRM: responsables, reglas, excepciones y pruebas. Una guía para automatizar el seguimiento con control.
 
 - [IA en marketing con supervisión humana](https://mood-agency.com/blog/ia-marketing-supervision-humana/): Diseña un piloto de IA para marketing: elige una tarea, protege la información y evalúa sus resultados con criterios claros y supervisión humana.
 
@@ -93,13 +92,10 @@ Los casos describen proyectos de Mood Agency; no garantizan resultados futuros. 
 
 - [Cómo encontrar empresas que necesitan tu producto en México](https://mood-agency.com/blog/como-encontrar-empresas-que-necesitan-tu-producto/): Método en 4 pasos para armar una lista de clientes potenciales en México con el directorio DENUE del INEGI y la ayuda de la IA.
 
-- [Por qué tu sitio web no genera cotizaciones](https://mood-agency.com/blog/por-que-tu-sitio-web-no-genera-cotizaciones/): Las 5 razones por las que un sitio industrial no recibe solicitudes de cotización y qué cambiar en cada una, empezando hoy.
 
 - [20 prompts para prospectar clientes B2B con IA](https://mood-agency.com/blog/prompts-para-prospectar-clientes-b2b/): Prompts listos para copiar: definir a tu cliente ideal, investigar empresas, escribir el primer mensaje y preparar la llamada.
 
-- [Cómo aparecer cuando le preguntan a ChatGPT por tu producto](https://mood-agency.com/blog/como-aparecer-en-chatgpt/): Acciones para que la información de tu empresa sea accesible y verificable en ChatGPT Search, con controles de rastreo y medición sin garantías.
 
-- [Seguimiento de cotizaciones con IA: secuencia de 7 contactos](https://mood-agency.com/blog/automatizar-seguimiento-comercial/): Qué decir y cuándo después de enviar una cotización. Siete contactos con un motivo distinto cada uno, listos para adaptar.
 
 - [Cómo generar leads B2B con poco presupuesto](https://mood-agency.com/blog/leads-b2b-con-poco-presupuesto/): Cinco acciones para generar oportunidades B2B con recursos limitados: cotizaciones abiertas, referidos, prospección, sitio web y contenido.
 
@@ -139,3 +135,14 @@ Los casos describen proyectos de Mood Agency; no garantizan resultados futuros. 
 - [Tiempo de respuesta en cotizaciones industriales: cómo detectar y corregir cuellos de botella](https://mood-agency.com/blog/tiempo-respuesta-proceso-cotizacion-industrial/): Mide la primera respuesta y el tiempo de cotización, detecta esperas y define responsables y plazos según la complejidad del requerimiento industrial. Autora: Liliana Ferro. Publicado: 2026-12-08.
 - [Marketing para distribuidores e importadores industriales: cómo diferenciarse cuando varios venden el mismo producto](https://mood-agency.com/blog/marketing-distribuidores-importadores-industriales/): Cómo mostrar el valor de tu distribuidora industrial: disponibilidad real, soporte técnico, catálogo por aplicación y seguimiento de recompra. Autora: Liliana Ferro. Publicado: 2026-12-08.
 - [Indicadores comerciales industriales: el tablero mensual de 7 métricas para tomar decisiones en dirección](https://mood-agency.com/blog/indicadores-ventas-industriales-tablero-direccion/): Siete indicadores para conectar oportunidades, cotizaciones y cierres industriales. Incluye fórmulas, fuentes y una agenda de revisión mensual. Autora: Liliana Ferro. Publicado: 2026-12-08.
+
+## Fundamentos industriales · volumen I · diciembre de 2026
+
+- [Marketing industrial en México: cómo conectar captación, cotización y seguimiento](https://mood-agency.com/blog/marketing-industrial-mexico/): Cómo conectar catálogo, captación y seguimiento comercial en una empresa industrial de México. Incluye un mapa para elegir el primer frente de mejora. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
+- [Por qué tu sitio web industrial no genera cotizaciones: diagnóstico paso a paso antes de pagar más tráfico](https://mood-agency.com/blog/por-que-tu-sitio-web-no-genera-cotizaciones/): Diagnostica las fricciones de tu web industrial: información técnica, formularios, experiencia móvil y entrega de solicitudes al equipo comercial. Autora: Liliana Ferro. Publicado: 2026-11-14. Revisado: 2026-12-08.
+- [Seguimiento de cotizaciones industriales: rutina en CRM, secuencia de 7 contactos y apoyo con IA](https://mood-agency.com/blog/automatizar-seguimiento-comercial/): Organiza responsables, próximas acciones y una secuencia adaptable de seguimiento de cotizaciones industriales, con IA supervisada y criterios de pausa. Autora: Liliana Ferro. Publicado: 2026-11-13. Revisado: 2026-12-08.
+- [Tu equipo tiene CRM: cómo evaluar si realmente lo está usando bien (antes de gastar en otro)](https://mood-agency.com/blog/evaluar-uso-adopcion-crm-ventas-industriales/): Evalúa procesos, datos y adopción del CRM antes de cambiar de software. Incluye una matriz de revisión y un plan orientativo de mejora. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
+- [De Excel a CRM: qué ordenar en tu operación industrial antes de migrar los contactos](https://mood-agency.com/blog/migrar-de-excel-a-crm-empresas-industriales/): Prepara empresas, contactos y cotizaciones para migrar de Excel a un CRM: asociaciones, depuración, permisos, prueba piloto y cambio de sistema. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
+- [Qué necesita un catálogo industrial para ayudar a cotizar](https://mood-agency.com/blog/catalogo-digital-industrial-cotizaciones/): Organiza productos, aplicaciones y especificaciones verificadas para facilitar solicitudes de cotización. Incluye una plantilla de ficha industrial. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
+- [SEO industrial por productos y aplicaciones: cómo priorizar contenido que ayude a vender](https://mood-agency.com/blog/seo-industrial-productos-aplicaciones/): Prioriza páginas de producto, aplicaciones y guías técnicas según demanda y encaje comercial. Incluye una matriz de intención, página y CTA. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
+- [Cómo trabajar la visibilidad de tu empresa industrial en ChatGPT y búsquedas con IA](https://mood-agency.com/blog/como-aparecer-en-chatgpt/): Qué puedes mejorar y medir para facilitar la visibilidad de tu empresa industrial en ChatGPT y las búsquedas con IA, sin prometer menciones. Autora: Liliana Ferro. Publicado: 2026-11-14. Revisado: 2026-12-08.

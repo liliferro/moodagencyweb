@@ -140,11 +140,6 @@
     "description": "Distingue clics, contactos y oportunidades con un embudo medible. Aprende qué eventos comprobar y cómo conectar la medición con el seguimiento comercial."
   },
   {
-    "path": "/blog/automatizar-seguimiento-comercial/",
-    "title": "Seguimiento de cotizaciones: secuencia de 7 contactos con IA",
-    "description": "Qué decir y cuándo después de enviar una cotización. Siete contactos con un motivo distinto cada uno, listos para adaptar."
-  },
-  {
     "path": "/blog/ia-marketing-supervision-humana/",
     "title": "IA en marketing con supervisión humana",
     "description": "Diseña un piloto de IA para marketing: elige una tarea, protege la información y evalúa sus resultados con criterios claros y supervisión humana."
@@ -165,19 +160,9 @@
     "description": "Método en 4 pasos para armar una lista de clientes potenciales en México con el directorio DENUE del INEGI y la ayuda de la IA."
   },
   {
-    "path": "/blog/por-que-tu-sitio-web-no-genera-cotizaciones/",
-    "title": "Por qué tu sitio web no genera cotizaciones (y cómo arreglarlo)",
-    "description": "Las 5 razones por las que un sitio industrial no recibe solicitudes de cotización y qué cambiar en cada una, empezando hoy."
-  },
-  {
     "path": "/blog/prompts-para-prospectar-clientes-b2b/",
     "title": "20 prompts para prospectar clientes B2B con ChatGPT o Claude",
     "description": "Prompts listos para copiar: definir a tu cliente ideal, investigar empresas, escribir el primer mensaje y preparar la llamada."
-  },
-  {
-    "path": "/blog/como-aparecer-en-chatgpt/",
-    "title": "Cómo hacer que tu empresa aparezca en ChatGPT",
-    "description": "Acciones para que la información de tu empresa sea accesible y verificable en ChatGPT Search, con controles de rastreo y medición sin garantías."
   },
   {
     "path": "/blog/leads-b2b-con-poco-presupuesto/",
@@ -278,5 +263,45 @@
     "path": "/blog/indicadores-ventas-industriales-tablero-direccion/",
     "title": "Indicadores comerciales industriales: el tablero mensual de 7 métricas para tomar decisiones en dirección",
     "description": "Siete indicadores para conectar oportunidades, cotizaciones y cierres industriales. Incluye fórmulas, fuentes y una agenda de revisión mensual."
+  },
+  {
+    "path": "/blog/marketing-industrial-mexico/",
+    "title": "Marketing industrial en México: cómo conectar captación, cotización y seguimiento",
+    "description": "Cómo conectar catálogo, captación y seguimiento comercial en una empresa industrial de México. Incluye un mapa para elegir el primer frente de mejora."
+  },
+  {
+    "path": "/blog/por-que-tu-sitio-web-no-genera-cotizaciones/",
+    "title": "Por qué tu sitio web industrial no genera cotizaciones: diagnóstico paso a paso antes de pagar más tráfico",
+    "description": "Diagnostica las fricciones de tu web industrial: información técnica, formularios, experiencia móvil y entrega de solicitudes al equipo comercial."
+  },
+  {
+    "path": "/blog/automatizar-seguimiento-comercial/",
+    "title": "Seguimiento de cotizaciones industriales: rutina en CRM, secuencia de 7 contactos y apoyo con IA",
+    "description": "Organiza responsables, próximas acciones y una secuencia adaptable de seguimiento de cotizaciones industriales, con IA supervisada y criterios de pausa."
+  },
+  {
+    "path": "/blog/evaluar-uso-adopcion-crm-ventas-industriales/",
+    "title": "Tu equipo tiene CRM: cómo evaluar si realmente lo está usando bien (antes de gastar en otro)",
+    "description": "Evalúa procesos, datos y adopción del CRM antes de cambiar de software. Incluye una matriz de revisión y un plan orientativo de mejora."
+  },
+  {
+    "path": "/blog/migrar-de-excel-a-crm-empresas-industriales/",
+    "title": "De Excel a CRM: qué ordenar en tu operación industrial antes de migrar los contactos",
+    "description": "Prepara empresas, contactos y cotizaciones para migrar de Excel a un CRM: asociaciones, depuración, permisos, prueba piloto y cambio de sistema."
+  },
+  {
+    "path": "/blog/catalogo-digital-industrial-cotizaciones/",
+    "title": "Qué necesita un catálogo industrial para ayudar a cotizar",
+    "description": "Organiza productos, aplicaciones y especificaciones verificadas para facilitar solicitudes de cotización. Incluye una plantilla de ficha industrial."
+  },
+  {
+    "path": "/blog/seo-industrial-productos-aplicaciones/",
+    "title": "SEO industrial por productos y aplicaciones: cómo priorizar contenido que ayude a vender",
+    "description": "Prioriza páginas de producto, aplicaciones y guías técnicas según demanda y encaje comercial. Incluye una matriz de intención, página y CTA."
+  },
+  {
+    "path": "/blog/como-aparecer-en-chatgpt/",
+    "title": "Cómo trabajar la visibilidad de tu empresa industrial en ChatGPT y búsquedas con IA",
+    "description": "Qué puedes mejorar y medir para facilitar la visibilidad de tu empresa industrial en ChatGPT y las búsquedas con IA, sin prometer menciones."
   }
 ]

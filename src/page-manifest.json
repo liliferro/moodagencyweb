@@ -195,11 +195,6 @@
     "description": "Qué es una landing que entrevista al visitante, en qué se diferencia de un formulario y de un chatbot, y cómo saber si le sirve a tu empresa."
   },
   {
-    "path": "/blog/como-demostrar-retorno-de-marketing/",
-    "title": "Cómo demostrar el retorno de marketing a dirección",
-    "description": "Qué números llevarle a tu director, cómo conectarlos con ventas y un reporte de una página que puedes armar este mes."
-  },
-  {
     "path": "/blog/como-elegir-agencia-de-leads-b2b/",
     "title": "Cómo elegir una agencia de leads B2B: 10 preguntas",
     "description": "Diez preguntas para hacerle a una agencia antes de firmar, qué respuesta esperar en cada una y las señales de alerta."
@@ -303,5 +298,25 @@
     "path": "/blog/como-aparecer-en-chatgpt/",
     "title": "Cómo trabajar la visibilidad de tu empresa industrial en ChatGPT y búsquedas con IA",
     "description": "Qué puedes mejorar y medir para facilitar la visibilidad de tu empresa industrial en ChatGPT y las búsquedas con IA, sin prometer menciones."
+  },
+  {
+    "path": "/blog/rebranding-industrial-cuando-actualizar-marca/",
+    "title": "Rebranding industrial: cuándo actualizar la marca de tu empresa y qué conservar",
+    "description": "Cómo decidir si tu empresa industrial necesita un rebranding, qué elementos conservar y cómo aplicar la identidad en catálogo, web y materiales comerciales."
+  },
+  {
+    "path": "/blog/capacitacion-ia-ventas-industriales-piloto/",
+    "title": "Capacitación en IA para ventas industriales: cómo elegir un piloto y evaluar su utilidad",
+    "description": "Elige una tarea comercial, capacita al equipo y evalúa un piloto de IA con datos autorizados, revisión humana y métricas de tiempo, calidad y adopción."
+  },
+  {
+    "path": "/blog/como-demostrar-retorno-de-marketing/",
+    "title": "Cómo demostrar el retorno de marketing B2B a dirección general en ciclos industriales",
+    "description": "Distingue ROAS, retorno de marketing y oportunidades abiertas. Incluye fórmulas, atribución con límites y un reporte por cohorte para dirección y finanzas."
+  },
+  {
+    "path": "/blog/google-ads-seo-linkedin-empresas-industriales/",
+    "title": "Google Ads, SEO o LinkedIn: criterios para elegir canales en una empresa industrial",
+    "description": "Compara búsqueda pagada, SEO/GEO y LinkedIn según demanda, margen, catálogo y capacidad de seguimiento. Define una prueba sin promesas de resultados."
   }
 ]

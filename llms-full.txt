@@ -330,7 +330,6 @@ Data de compra: Procesamos datos de compra (género, edad, ticket medio) para de
 
 - [Landing que entrevista: de visita a conversación con IA](https://mood-agency.com/blog/landing-conversacional-con-ia/): Qué es una landing que entrevista al visitante, en qué se diferencia de un formulario y de un chatbot, y cómo saber si le sirve a tu empresa.
 
-- [Cómo demostrar el retorno de marketing a dirección](https://mood-agency.com/blog/como-demostrar-retorno-de-marketing/): Qué números llevarle a tu director, cómo conectarlos con ventas y un reporte de una página que puedes armar este mes.
 
 - [Cómo elegir una agencia de generación de leads B2B](https://mood-agency.com/blog/como-elegir-agencia-de-leads-b2b/): Diez preguntas para hacerle a una agencia antes de firmar, qué respuesta esperar en cada una y las señales de alerta.
 
@@ -367,3 +366,10 @@ Data de compra: Procesamos datos de compra (género, edad, ticket medio) para de
 - [Qué necesita un catálogo industrial para ayudar a cotizar](https://mood-agency.com/blog/catalogo-digital-industrial-cotizaciones/): Organiza productos, aplicaciones y especificaciones verificadas para facilitar solicitudes de cotización. Incluye una plantilla de ficha industrial. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
 - [SEO industrial por productos y aplicaciones: cómo priorizar contenido que ayude a vender](https://mood-agency.com/blog/seo-industrial-productos-aplicaciones/): Prioriza páginas de producto, aplicaciones y guías técnicas según demanda y encaje comercial. Incluye una matriz de intención, página y CTA. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
 - [Cómo trabajar la visibilidad de tu empresa industrial en ChatGPT y búsquedas con IA](https://mood-agency.com/blog/como-aparecer-en-chatgpt/): Qué puedes mejorar y medir para facilitar la visibilidad de tu empresa industrial en ChatGPT y las búsquedas con IA, sin prometer menciones. Autora: Liliana Ferro. Publicado: 2026-11-14. Revisado: 2026-12-08.
+
+## Decisiones de marketing industrial · volumen III · diciembre de 2026
+
+- [Rebranding industrial: cuándo actualizar la marca de tu empresa y qué conservar](https://mood-agency.com/blog/rebranding-industrial-cuando-actualizar-marca/): Cómo decidir si tu empresa industrial necesita un rebranding, qué elementos conservar y cómo aplicar la identidad en catálogo, web y materiales comerciales. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
+- [Capacitación en IA para ventas industriales: cómo elegir un piloto y evaluar su utilidad](https://mood-agency.com/blog/capacitacion-ia-ventas-industriales-piloto/): Elige una tarea comercial, capacita al equipo y evalúa un piloto de IA con datos autorizados, revisión humana y métricas de tiempo, calidad y adopción. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
+- [Cómo demostrar el retorno de marketing B2B a dirección general en ciclos industriales](https://mood-agency.com/blog/como-demostrar-retorno-de-marketing/): Distingue ROAS, retorno de marketing y oportunidades abiertas. Incluye fórmulas, atribución con límites y un reporte por cohorte para dirección y finanzas. Autora: Liliana Ferro. Publicado: 2026-11-14. Revisado: 2026-12-08.
+- [Google Ads, SEO o LinkedIn: criterios para elegir canales en una empresa industrial](https://mood-agency.com/blog/google-ads-seo-linkedin-empresas-industriales/): Compara búsqueda pagada, SEO/GEO y LinkedIn según demanda, margen, catálogo y capacidad de seguimiento. Define una prueba sin promesas de resultados. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.

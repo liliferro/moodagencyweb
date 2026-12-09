@@ -238,5 +238,45 @@
     "path": "/politica-editorial/",
     "title": "Política editorial",
     "description": "Quién escribe y revisa el blog de Mood Agency, cómo se citan las cifras, cómo se usa la inteligencia artificial y cómo se corrigen los artículos."
+  },
+  {
+    "path": "/blog/reducir-dependencia-referidos-ventas-industriales/",
+    "title": "Cómo reducir la dependencia de referidos en una empresa industrial establecida",
+    "description": "Cómo diversificar la captación industrial sin abandonar los referidos: evalúa la concentración de clientes, prepara tu web y mide las nuevas oportunidades."
+  },
+  {
+    "path": "/blog/automatizacion-comercial-b2b-empresas-industriales/",
+    "title": "Automatización comercial B2B en la industria: qué ordenar primero y qué no automatizar",
+    "description": "Qué ordenar antes de automatizar ventas industriales: captura, asignación y seguimiento en CRM, con control humano sobre precios y decisiones técnicas."
+  },
+  {
+    "path": "/blog/guia-ti-integracion-crm-ia-comercial-industrial/",
+    "title": "Qué revisar desde TI y sistemas antes de integrar un CRM o herramientas de IA comercial",
+    "description": "Guía para TI: integra CRM e IA comercial con datos ordenados, permisos adecuados, límites frente al ERP y documentación para mantener la operación."
+  },
+  {
+    "path": "/blog/como-comparar-propuestas-agencia-marketing-industrial/",
+    "title": "Qué pedir en una propuesta de agencia de marketing industrial para comparar alcance y costo total",
+    "description": "Compara propuestas de marketing industrial por alcance, licencias, inversión en medios, dedicación interna y condiciones de entrega de activos."
+  },
+  {
+    "path": "/blog/crear-contenido-tecnico-industrial-con-expertos/",
+    "title": "Cómo crear contenido técnico útil con tus ingenieros sin frenar la operación",
+    "description": "Convierte el conocimiento de tus ingenieros en artículos y fichas útiles con entrevistas enfocadas, apoyo de IA y revisión técnica documentada."
+  },
+  {
+    "path": "/blog/tiempo-respuesta-proceso-cotizacion-industrial/",
+    "title": "Tiempo de respuesta en cotizaciones industriales: cómo detectar y corregir cuellos de botella",
+    "description": "Mide la primera respuesta y el tiempo de cotización, detecta esperas y define responsables y plazos según la complejidad del requerimiento industrial."
+  },
+  {
+    "path": "/blog/marketing-distribuidores-importadores-industriales/",
+    "title": "Marketing para distribuidores e importadores industriales: cómo diferenciarse cuando varios venden el mismo producto",
+    "description": "Cómo mostrar el valor de tu distribuidora industrial: disponibilidad real, soporte técnico, catálogo por aplicación y seguimiento de recompra."
+  },
+  {
+    "path": "/blog/indicadores-ventas-industriales-tablero-direccion/",
+    "title": "Indicadores comerciales industriales: el tablero mensual de 7 métricas para tomar decisiones en dirección",
+    "description": "Siete indicadores para conectar oportunidades, cotizaciones y cierres industriales. Incluye fórmulas, fuentes y una agenda de revisión mensual."
   }
 ]

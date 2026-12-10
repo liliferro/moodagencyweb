@@ -14,6 +14,13 @@
         "Google: funciones de IA y tu sitio web",
         "https://developers.google.com/search/docs/appearance/ai-features"
       ]
+    ],
+    "image": "/assets/blog/seo-tecnico-web-indexable.webp",
+    "image_width": 1536,
+    "image_height": 1024,
+    "image_alt": "Lupa sobre una página web y tarjetas enlazadas que representan una estructura fácil de explorar.",
+    "topics": [
+      "seo"
     ]
   },
   {
@@ -35,6 +42,13 @@
     "related": [
       "indicadores-ventas-industriales-tablero-direccion",
       "como-demostrar-retorno-de-marketing"
+    ],
+    "image": "/assets/blog/medir-leads-sin-confundir-clics-con-clientes.webp",
+    "image_width": 1536,
+    "image_height": 1024,
+    "image_alt": "Un clic, una consulta recibida y clientes representados como etapas diferentes mediante figuras de papel.",
+    "topics": [
+      "medicion"
     ]
   },
   {
@@ -51,6 +65,13 @@
     ],
     "related": [
       "capacitacion-ia-ventas-industriales-piloto"
+    ],
+    "image": "/assets/blog/ia-marketing-supervision-humana.webp",
+    "image_width": 1536,
+    "image_height": 1024,
+    "image_alt": "Una persona revisa un documento generado con apoyo de IA junto a una computadora y un símbolo de protección.",
+    "topics": [
+      "ia"
     ]
   },
   {
@@ -71,6 +92,14 @@
     ],
     "related": [
       "crear-contenido-tecnico-industrial-con-expertos"
+    ],
+    "image": "/assets/blog/contenido-util-para-personas-y-buscadores.webp",
+    "image_width": 1536,
+    "image_height": 1024,
+    "image_alt": "Un libro abierto, una persona lectora, una lupa y fichas de fuentes ilustran contenido útil y verificable.",
+    "topics": [
+      "seo",
+      "estrategia"
     ]
   },
   {
@@ -87,6 +116,13 @@
     ],
     "related": [
       "rebranding-industrial-cuando-actualizar-marca"
+    ],
+    "image": "/assets/blog/web-que-convierte-sin-friccion.webp",
+    "image_width": 1536,
+    "image_height": 1024,
+    "image_alt": "Un teléfono, un formulario sencillo y dos personas conectados por un camino de papel que facilita el contacto.",
+    "topics": [
+      "web"
     ]
   },
   {
@@ -130,6 +166,10 @@
     "related": [
       "por-que-tu-sitio-web-no-genera-cotizaciones",
       "como-aparecer-en-chatgpt"
+    ],
+    "topics": [
+      "ventas",
+      "ia"
     ]
   },
   {
@@ -160,6 +200,10 @@
     "related": [
       "como-aparecer-en-chatgpt",
       "leads-b2b-con-poco-presupuesto"
+    ],
+    "topics": [
+      "ventas",
+      "ia"
     ]
   },
   {
@@ -191,6 +235,10 @@
       "correos-en-frio-con-ia",
       "ia-para-vendedores-industriales",
       "google-ads-seo-linkedin-empresas-industriales"
+    ],
+    "topics": [
+      "ventas",
+      "estrategia"
     ]
   },
   {
@@ -225,6 +273,10 @@
     "related": [
       "como-calificar-leads-b2b",
       "crm-para-empresa-industrial"
+    ],
+    "topics": [
+      "ventas",
+      "ia"
     ]
   },
   {
@@ -259,6 +311,10 @@
     "related": [
       "ia-para-vendedores-industriales",
       "landing-conversacional-con-ia"
+    ],
+    "topics": [
+      "ventas",
+      "ia"
     ]
   },
   {
@@ -295,6 +351,10 @@
       "crm-para-empresa-industrial",
       "como-demostrar-retorno-de-marketing",
       "capacitacion-ia-ventas-industriales-piloto"
+    ],
+    "topics": [
+      "ventas",
+      "ia"
     ]
   },
   {
@@ -334,6 +394,9 @@
       "guia-ti-integracion-crm-ia-comercial-industrial",
       "evaluar-uso-adopcion-crm-ventas-industriales",
       "migrar-de-excel-a-crm-empresas-industriales"
+    ],
+    "topics": [
+      "ventas"
     ]
   },
   {
@@ -368,6 +431,10 @@
     "related": [
       "como-demostrar-retorno-de-marketing",
       "como-encontrar-empresas-que-necesitan-tu-producto"
+    ],
+    "topics": [
+      "web",
+      "ia"
     ]
   },
   {
@@ -403,6 +470,9 @@
       "como-encontrar-empresas-que-necesitan-tu-producto",
       "prompts-para-prospectar-clientes-b2b",
       "como-comparar-propuestas-agencia-marketing-industrial"
+    ],
+    "topics": [
+      "estrategia"
     ]
   },
   {
@@ -427,6 +497,10 @@
       "como-encontrar-empresas-que-necesitan-tu-producto",
       "indicadores-ventas-industriales-tablero-direccion",
       "marketing-industrial-mexico"
+    ],
+    "topics": [
+      "ventas",
+      "estrategia"
     ]
   },
   {
@@ -450,6 +524,10 @@
       "guia-ti-integracion-crm-ia-comercial-industrial",
       "tiempo-respuesta-proceso-cotizacion-industrial",
       "automatizar-seguimiento-comercial"
+    ],
+    "topics": [
+      "ventas",
+      "ia"
     ]
   },
   {
@@ -479,6 +557,10 @@
       "como-comparar-propuestas-agencia-marketing-industrial",
       "evaluar-uso-adopcion-crm-ventas-industriales",
       "migrar-de-excel-a-crm-empresas-industriales"
+    ],
+    "topics": [
+      "ventas",
+      "ia"
     ]
   },
   {
@@ -506,6 +588,9 @@
       "guia-ti-integracion-crm-ia-comercial-industrial",
       "como-elegir-agencia-de-leads-b2b",
       "indicadores-ventas-industriales-tablero-direccion"
+    ],
+    "topics": [
+      "estrategia"
     ]
   },
   {
@@ -535,6 +620,10 @@
       "automatizacion-comercial-b2b-empresas-industriales",
       "catalogo-digital-industrial-cotizaciones",
       "seo-industrial-productos-aplicaciones"
+    ],
+    "topics": [
+      "seo",
+      "estrategia"
     ]
   },
   {
@@ -559,6 +648,9 @@
       "indicadores-ventas-industriales-tablero-direccion",
       "por-que-tu-sitio-web-no-genera-cotizaciones",
       "automatizar-seguimiento-comercial"
+    ],
+    "topics": [
+      "ventas"
     ]
   },
   {
@@ -582,6 +674,10 @@
       "reducir-dependencia-referidos-ventas-industriales",
       "crear-contenido-tecnico-industrial-con-expertos",
       "por-que-tu-sitio-web-no-genera-cotizaciones"
+    ],
+    "topics": [
+      "estrategia",
+      "ventas"
     ]
   },
   {
@@ -605,6 +701,10 @@
       "tiempo-respuesta-proceso-cotizacion-industrial",
       "como-demostrar-retorno-de-marketing",
       "medir-leads-sin-confundir-clics-con-clientes"
+    ],
+    "topics": [
+      "medicion",
+      "ventas"
     ]
   },
   {
@@ -633,7 +733,10 @@
     ],
     "datePublished": "2026-12-08T22:00:00-06:00",
     "dateModified": "2026-12-08T22:00:00-06:00",
-    "updated": false
+    "updated": false,
+    "topics": [
+      "estrategia"
+    ]
   },
   {
     "slug": "por-que-tu-sitio-web-no-genera-cotizaciones",
@@ -658,7 +761,11 @@
     ],
     "datePublished": "2026-11-14T02:25:11-06:00",
     "dateModified": "2026-12-08T22:00:00-06:00",
-    "updated": true
+    "updated": true,
+    "topics": [
+      "web",
+      "ventas"
+    ]
   },
   {
     "slug": "automatizar-seguimiento-comercial",
@@ -682,7 +789,11 @@
     ],
     "datePublished": "2026-11-13T22:00:00-06:00",
     "dateModified": "2026-12-08T22:00:00-06:00",
-    "updated": true
+    "updated": true,
+    "topics": [
+      "ventas",
+      "ia"
+    ]
   },
   {
     "slug": "evaluar-uso-adopcion-crm-ventas-industriales",
@@ -706,7 +817,10 @@
     ],
     "datePublished": "2026-12-08T22:00:00-06:00",
     "dateModified": "2026-12-08T22:00:00-06:00",
-    "updated": false
+    "updated": false,
+    "topics": [
+      "ventas"
+    ]
   },
   {
     "slug": "migrar-de-excel-a-crm-empresas-industriales",
@@ -730,7 +844,10 @@
     ],
     "datePublished": "2026-12-08T22:00:00-06:00",
     "dateModified": "2026-12-08T22:00:00-06:00",
-    "updated": false
+    "updated": false,
+    "topics": [
+      "ventas"
+    ]
   },
   {
     "slug": "catalogo-digital-industrial-cotizaciones",
@@ -754,7 +871,11 @@
     ],
     "datePublished": "2026-12-08T22:00:00-06:00",
     "dateModified": "2026-12-08T22:00:00-06:00",
-    "updated": false
+    "updated": false,
+    "topics": [
+      "web",
+      "ventas"
+    ]
   },
   {
     "slug": "seo-industrial-productos-aplicaciones",
@@ -783,7 +904,10 @@
     ],
     "datePublished": "2026-12-08T22:00:00-06:00",
     "dateModified": "2026-12-08T22:00:00-06:00",
-    "updated": false
+    "updated": false,
+    "topics": [
+      "seo"
+    ]
   },
   {
     "slug": "como-aparecer-en-chatgpt",
@@ -823,7 +947,11 @@
     ],
     "datePublished": "2026-11-14T02:25:11-06:00",
     "dateModified": "2026-12-08T22:00:00-06:00",
-    "updated": true
+    "updated": true,
+    "topics": [
+      "seo",
+      "ia"
+    ]
   },
   {
     "slug": "rebranding-industrial-cuando-actualizar-marca",
@@ -851,7 +979,11 @@
     ],
     "datePublished": "2026-12-08T23:00:00-06:00",
     "dateModified": "2026-12-08T23:00:00-06:00",
-    "updated": false
+    "updated": false,
+    "topics": [
+      "web",
+      "estrategia"
+    ]
   },
   {
     "slug": "capacitacion-ia-ventas-industriales-piloto",
@@ -879,7 +1011,11 @@
     ],
     "datePublished": "2026-12-08T23:00:00-06:00",
     "dateModified": "2026-12-08T23:00:00-06:00",
-    "updated": false
+    "updated": false,
+    "topics": [
+      "ia",
+      "ventas"
+    ]
   },
   {
     "slug": "como-demostrar-retorno-de-marketing",
@@ -911,7 +1047,10 @@
     ],
     "datePublished": "2026-11-14T02:25:11-06:00",
     "dateModified": "2026-12-08T23:00:00-06:00",
-    "updated": true
+    "updated": true,
+    "topics": [
+      "medicion"
+    ]
   },
   {
     "slug": "google-ads-seo-linkedin-empresas-industriales",
@@ -951,6 +1090,10 @@
     ],
     "datePublished": "2026-12-08T23:00:00-06:00",
     "dateModified": "2026-12-08T23:00:00-06:00",
-    "updated": false
+    "updated": false,
+    "topics": [
+      "estrategia",
+      "seo"
+    ]
   }
 ]

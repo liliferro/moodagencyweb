@@ -1,0 +1,8 @@
+.blog-filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+.blog-filters button{min-height:44px;padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--text);font-family:Archivo,system-ui,sans-serif;font-size:14px;line-height:1.4;font-weight:600}
+.blog-filters button:hover{border-color:var(--text)}
+.blog-filters button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.blog-filters button:focus-visible{outline:3px solid var(--text);outline-offset:4px}
+.blog-topic-count{font-size:15px;color:var(--muted);margin-bottom:28px}
+#blog-articles>[hidden]{display:none!important}
+@media(max-width:600px){.blog-filters{gap:8px}.blog-filters button{padding:10px 14px;font-size:13px}}

@@ -115,10 +115,10 @@
   },
   {
     "slug": "posicionamiento-geo",
-    "title": "SEO y posicionamiento GEO con IA",
-    "desc": "Integramos SEO, IA y tecnología de medición para mejorar cómo se encuentra y comprende tu empresa en buscadores y respuestas de IA. Usamos IA para explorar preguntas de compra y apoyar el análisis de contenido. Contrastamos los hallazgos con fuentes y conocimiento experto para priorizar mejoras técnicas y editoriales.",
-    "metaTitle": "SEO y posicionamiento GEO con IA en México",
-    "metaDesc": "Conecta SEO, contenido experto e IA con Mood Agency. Investigamos preguntas, revisamos fuentes y medimos menciones, citas y consultas comerciales.",
+    "title": "SEO, GEO y B2A con IA",
+    "desc": "Mejoramos tu visibilidad en buscadores y respuestas de IA. Con B2A (Business to Agent), preparamos tu web para que agentes de IA consulten información y realicen acciones autorizadas, mediante WebMCP e integraciones MCP según la compatibilidad del proyecto. Usamos IA para explorar preguntas de compra y apoyar el análisis de contenido. Contrastamos los hallazgos con fuentes y conocimiento experto para priorizar mejoras técnicas y editoriales.",
+    "metaTitle": "SEO, GEO y B2A: web preparada para agentes de IA",
+    "metaDesc": "Conecta visibilidad SEO y GEO con B2A. Mood prepara tu web para interactuar con agentes de IA mediante WebMCP e integraciones MCP según tu proyecto.",
     "deliver": [
       "Diagnóstico SEO y muestra documentada de respuestas de IA",
       "Investigación de preguntas de compra asistida por IA",
@@ -128,8 +128,10 @@
     "applications": [
       "La IA apoya la exploración de temas y preguntas; contrastamos las prioridades con búsquedas, información comercial y fuentes disponibles.",
       "Revisamos estructura y contenido con herramientas técnicas e IA, validando cada afirmación antes de publicarla.",
-      "Documentamos preguntas, respuestas, fechas y fuentes para observar menciones y citas y orientar el siguiente ciclo de mejoras."
+      "Documentamos preguntas, respuestas, fechas y fuentes para observar menciones y citas y orientar el siguiente ciclo de mejoras.",
+      "Diseñamos la preparación B2A de tu web: información estructurada, acciones para agentes e integraciones WebMCP o MCP según compatibilidad, permisos y alcance."
     ],
-    "measurement": "Separamos indexación, menciones, citas, visitas y consultas; la aparición en una respuesta de IA no se garantiza."
+    "measurement": "Separamos indexación, menciones, citas, visitas y consultas; la aparición en una respuesta de IA no se garantiza.",
+    "cardDesc": "Mejoramos tu visibilidad en buscadores y respuestas de IA. Con B2A (Business to Agent), preparamos tu web para que agentes de IA consulten información y realicen acciones autorizadas, mediante WebMCP e integraciones MCP según la compatibilidad del proyecto."
   }
 ]

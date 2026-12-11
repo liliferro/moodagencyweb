@@ -7,7 +7,7 @@ BASE = 'https://mood-agency.com'
 ROOT = Path(__file__).resolve().parent.parent
 UPDATED_PATHS = {'/', '/servicios/', '/servicios/posicionamiento-geo/', '/blog/contenido-util-para-personas-y-buscadores/', '/blog/seo-tecnico-web-indexable/', '/blog/ia-marketing-supervision-humana/'}
 META = {
- '/servicios/posicionamiento-geo/': ('Posicionamiento GEO para empresas en México', 'Mejora la visibilidad de tu empresa en buscadores y respuestas de IA. Mood Agency conecta SEO, contenido B2B y medición GEO en México.'),
+ '/servicios/posicionamiento-geo/': ('SEO, GEO y B2A: web preparada para agentes de IA', 'Conecta visibilidad SEO y GEO con B2A. Mood prepara tu web para interactuar con agentes de IA mediante WebMCP e integraciones MCP según tu proyecto.'),
  '/': ('Agencia de marketing e IA en CDMX', 'Impulsa tu negocio con Mood Agency: estrategia de marketing, desarrollo web, ecommerce, automatización e IA aplicada desde Ciudad de México.'),
  '/servicios/': ('Servicios de marketing, web e IA', 'Explora los servicios de Mood Agency: posicionamiento GEO, estrategia, desarrollo web, generación de leads, ecommerce, automatización e IA.'),
  '/servicios/marketing-estrategico/': ('Estrategia de marketing para empresas', 'Define audiencias, propuesta de valor, canales e indicadores con Mood Agency. Convertimos tus objetivos comerciales en un plan de marketing ejecutable.'),

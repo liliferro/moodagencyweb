@@ -314,7 +314,7 @@ Data de compra: Procesamos datos de compra (género, edad, ticket medio) para de
 - [Cómo encontrar empresas que necesitan tu producto en México](https://mood-agency.com/blog/como-encontrar-empresas-que-necesitan-tu-producto/): Método en 4 pasos para armar una lista de clientes potenciales en México con el directorio DENUE del INEGI y la ayuda de la IA.
 
 
-- [20 prompts para prospectar clientes B2B con IA](https://mood-agency.com/blog/prompts-para-prospectar-clientes-b2b/): Prompts listos para copiar: definir a tu cliente ideal, investigar empresas, escribir el primer mensaje y preparar la llamada.
+- [20 prompts para prospectar clientes con IA](https://mood-agency.com/blog/prompts-para-prospectar-clientes-b2b/): Prompts listos para copiar: definir a tu cliente ideal, investigar empresas, escribir el primer mensaje y preparar la llamada.
 
 
 
@@ -326,7 +326,7 @@ Data de compra: Procesamos datos de compra (género, edad, ticket medio) para de
 
 - [IA para vendedores que visitan clientes: 10 usos que ahorran tiempo](https://mood-agency.com/blog/ia-para-vendedores-industriales/): Diez tareas en las que la IA puede ayudar a vendedores industriales: preparar reuniones, redactar borradores, resumir notas y organizar el seguimiento.
 
-- [Qué CRM le conviene a una empresa que vende por cotización](https://mood-agency.com/blog/crm-para-empresa-industrial/): Cómo elegir un CRM para ventas industriales, las cinco cosas que sí debe hacer y cómo lograr que los vendedores lo llenen.
+- [¿Qué CRM le conviene a una empresa que vende por cotización?](https://mood-agency.com/blog/crm-para-empresa-industrial/): Cómo elegir un CRM para ventas industriales, las cinco cosas que sí debe hacer y cómo lograr que los vendedores lo llenen.
 
 - [Landing que entrevista: de visita a conversación con IA](https://mood-agency.com/blog/landing-conversacional-con-ia/): Qué es una landing que entrevista al visitante, en qué se diferencia de un formulario y de un chatbot, y cómo saber si le sirve a tu empresa.
 
@@ -360,12 +360,12 @@ Data de compra: Procesamos datos de compra (género, edad, ticket medio) para de
 
 - [Marketing industrial en México: cómo conectar captación, cotización y seguimiento](https://mood-agency.com/blog/marketing-industrial-mexico/): Cómo conectar catálogo, captación y seguimiento comercial en una empresa industrial de México. Incluye un mapa para elegir el primer frente de mejora. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
 - [Por qué tu sitio web industrial no genera cotizaciones: diagnóstico paso a paso antes de pagar más tráfico](https://mood-agency.com/blog/por-que-tu-sitio-web-no-genera-cotizaciones/): Diagnostica las fricciones de tu web industrial: información técnica, formularios, experiencia móvil y entrega de solicitudes al equipo comercial. Autora: Liliana Ferro. Publicado: 2026-11-14. Revisado: 2026-12-08.
-- [Seguimiento de cotizaciones industriales: rutina en CRM, secuencia de 7 contactos y apoyo con IA](https://mood-agency.com/blog/automatizar-seguimiento-comercial/): Organiza responsables, próximas acciones y una secuencia adaptable de seguimiento de cotizaciones industriales, con IA supervisada y criterios de pausa. Autora: Liliana Ferro. Publicado: 2026-11-13. Revisado: 2026-12-08.
+- [Seguimiento de cotizaciones: rutina en CRM, secuencia de 7 contactos y apoyo con IA](https://mood-agency.com/blog/automatizar-seguimiento-comercial/): Organiza responsables, próximas acciones y una secuencia adaptable de seguimiento de cotizaciones industriales, con IA supervisada y criterios de pausa. Autora: Liliana Ferro. Publicado: 2026-11-13. Revisado: 2026-12-08.
 - [Tu equipo tiene CRM: cómo evaluar si realmente lo está usando bien (antes de gastar en otro)](https://mood-agency.com/blog/evaluar-uso-adopcion-crm-ventas-industriales/): Evalúa procesos, datos y adopción del CRM antes de cambiar de software. Incluye una matriz de revisión y un plan orientativo de mejora. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
-- [De Excel a CRM: qué ordenar en tu operación industrial antes de migrar los contactos](https://mood-agency.com/blog/migrar-de-excel-a-crm-empresas-industriales/): Prepara empresas, contactos y cotizaciones para migrar de Excel a un CRM: asociaciones, depuración, permisos, prueba piloto y cambio de sistema. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
+- [De Excel a CRM: qué ordenar en tu operación antes de migrar los contactos](https://mood-agency.com/blog/migrar-de-excel-a-crm-empresas-industriales/): Prepara empresas, contactos y cotizaciones para migrar de Excel a un CRM: asociaciones, depuración, permisos, prueba piloto y cambio de sistema. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
 - [Qué necesita un catálogo industrial para ayudar a cotizar](https://mood-agency.com/blog/catalogo-digital-industrial-cotizaciones/): Organiza productos, aplicaciones y especificaciones verificadas para facilitar solicitudes de cotización. Incluye una plantilla de ficha industrial. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
 - [SEO industrial por productos y aplicaciones: cómo priorizar contenido que ayude a vender](https://mood-agency.com/blog/seo-industrial-productos-aplicaciones/): Prioriza páginas de producto, aplicaciones y guías técnicas según demanda y encaje comercial. Incluye una matriz de intención, página y CTA. Autora: Liliana Ferro. Publicado: 2026-12-08. Revisado: 2026-12-08.
-- [Cómo trabajar la visibilidad de tu empresa industrial en ChatGPT y búsquedas con IA](https://mood-agency.com/blog/como-aparecer-en-chatgpt/): Qué puedes mejorar y medir para facilitar la visibilidad de tu empresa industrial en ChatGPT y las búsquedas con IA, sin prometer menciones. Autora: Liliana Ferro. Publicado: 2026-11-14. Revisado: 2026-12-08.
+- [Cómo trabajar la visibilidad de tu empresa en ChatGPT y búsquedas con IA](https://mood-agency.com/blog/como-aparecer-en-chatgpt/): Qué puedes mejorar y medir para facilitar la visibilidad de tu empresa industrial en ChatGPT y las búsquedas con IA, sin prometer menciones. Autora: Liliana Ferro. Publicado: 2026-11-14. Revisado: 2026-12-08.
 
 ## Decisiones de marketing industrial · volumen III · diciembre de 2026
 

@@ -41,7 +41,7 @@
   const menu=document.getElementById('menu-toggle'),nav=document.getElementById('main-nav');
   menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus()}});
-  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const href=a.getAttribute('href')||'';if(a.dataset.cta)track('cta_click',{cta_id:a.dataset.cta,page_path:location.pathname});if(a.dataset.social)track('click_social',{network:a.dataset.social});if(href.startsWith('mailto:'))track('click_email');if(href.startsWith('tel:'))track('click_phone');if(href.startsWith('https://wa.me/'))track('click_whatsapp');});
+  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const href=a.getAttribute('href')||'';if(a.dataset.cta)track('cta_click',{cta_id:a.dataset.cta,page_path:location.pathname});if(a.dataset.social)track('click_social',{network:a.dataset.social});if(href.startsWith('mailto:'))track('click_email');if(href.startsWith('tel:'))track('click_phone');if(href.startsWith('https://wa.me/')){track('click_whatsapp');if(/^https:\/\/wa\.me\/525573513896(?:[/?#]|$)/.test(href)&&allowGa&&consent.analytics&&safeRead(sessionStorage,'mood-lead-whatsapp')!=='1'){track('generate_lead',{method:'whatsapp'});safeWrite(sessionStorage,'mood-lead-whatsapp','1');}}});
   const depths=new Set();window.addEventListener('scroll',()=>{const length=document.documentElement.scrollHeight-innerHeight;if(length<=0)return;const pct=100*scrollY/length;for(const n of [25,50,75,90])if(pct>=n&&!depths.has(n)){depths.add(n);track('scroll_depth',{percent_scrolled:n});}},{passive:true});
   const industry=document.getElementById('filter-industry'),service=document.getElementById('filter-service');
   function filter(){let n=0;document.querySelectorAll('[data-case-card]').forEach(c=>{const show=(!industry.value||c.dataset.industry===industry.value)&&(!service.value||c.dataset.service===service.value);c.hidden=!show;if(show)n++;});document.getElementById('filter-count').textContent=n+(n===1?' case study':' case studies');}
@@ -71,7 +71,7 @@
       },
       onFormSubmitted:()=>{
         if(submitted)return;submitted=true;
-        track('generate_lead',{lead_id:leadId,form_id:formId,currency:'MXN',value:0});
+        track('generate_lead',{method:'hubspot_form',lead_id:leadId,form_id:formId,currency:'MXN',value:0});
         safeWrite(sessionStorage,'mood-form-submitted','1');
         setTimeout(()=>location.assign('/en/thank-you/'),500);
       }

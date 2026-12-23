@@ -16,7 +16,8 @@
       "Exploramos propuestas de mensajes y contenidos con IA, alineadas con la identidad de marca y sujetas a revisión.",
       "Conectamos los datos disponibles en un tablero para priorizar pruebas y evaluar qué acciones generan oportunidades."
     ],
-    "measurement": "Medimos el avance del plan, la respuesta a los mensajes y las oportunidades por canal según los datos disponibles."
+    "measurement": "Medimos el avance del plan, la respuesta a los mensajes y las oportunidades por canal según los datos disponibles.",
+    "cardDesc": "conectamos estrategia de marketing, IA y análisis de datos para definir dónde y cómo crecer."
   },
   {
     "slug": "desarrollo-web",
@@ -35,7 +36,8 @@
       "Aceleramos tareas de desarrollo y documentación con IA, revisando el código y probando las funciones antes de publicar.",
       "Cuando aporta valor al proyecto, integramos asistentes basados en contenido aprobado, búsqueda o captación conectada con el CRM."
     ],
-    "measurement": "Medimos navegación, velocidad, contactos y conversión; las funciones de IA se evalúan también por la calidad de sus respuestas."
+    "measurement": "Medimos navegación, velocidad, contactos y conversión; las funciones de IA se evalúan también por la calidad de sus respuestas.",
+    "cardDesc": "integramos IA, diseño y tecnología para crear sitios web orientados a los objetivos de tu negocio."
   },
   {
     "slug": "performance-y-leads",
@@ -54,7 +56,8 @@
       "Generamos y revisamos variantes creativas para probar mensajes, propuestas de valor y páginas de destino.",
       "Diseñamos clasificación y resúmenes de consultas con IA para facilitar la priorización comercial; las reglas y el seguimiento se acuerdan con ventas."
     ],
-    "measurement": "Evaluamos costo por oportunidad, calidad del lead y avance comercial cuando existe información suficiente en el CRM."
+    "measurement": "Evaluamos costo por oportunidad, calidad del lead y avance comercial cuando existe información suficiente en el CRM.",
+    "cardDesc": "combinamos publicidad, IA y tecnología comercial para captar y trabajar oportunidades de venta."
   },
   {
     "slug": "ecommerce",
@@ -73,7 +76,8 @@
       "Analizamos patrones de compra y recurrencia para proponer segmentos y acciones de retención.",
       "Integramos seguimiento de carritos, comunicaciones y funciones de recomendación cuando la plataforma y los datos lo permiten."
     ],
-    "measurement": "Medimos conversión, valor de compra y recurrencia; en membresías, también cancelaciones y permanencia cuando los datos están disponibles."
+    "measurement": "Medimos conversión, valor de compra y recurrencia; en membresías, también cancelaciones y permanencia cuando los datos están disponibles.",
+    "cardDesc": "integramos IA, ecommerce y automatización para mejorar el recorrido de tu cliente y la relación con él."
   },
   {
     "slug": "automatizacion",
@@ -92,14 +96,15 @@
       "Integramos IA para clasificar solicitudes, resumir conversaciones o preparar borradores dentro del flujo acordado.",
       "Conectamos los resultados con herramientas compatibles y definimos alertas, aprobaciones y derivación a una persona."
     ],
-    "measurement": "Comparamos tiempo de gestión, tareas manuales, errores y tiempos de respuesta con la situación inicial."
+    "measurement": "Comparamos tiempo de gestión, tareas manuales, errores y tiempos de respuesta con la situación inicial.",
+    "cardDesc": "conectamos herramientas, automatización e IA para reducir tareas repetitivas de marketing y ventas."
   },
   {
     "slug": "inteligencia-artificial",
     "title": "Consultoría e implementación de IA",
-    "desc": "Integramos IA en los procesos, herramientas y capacidades de tu equipo para resolver necesidades concretas del negocio. Priorizamos casos de uso, desarrollamos pilotos y conectamos soluciones con tu operación. La capacitación y la evaluación de calidad permiten llevar la IA al trabajo diario con criterio.",
-    "metaTitle": "Consultoría e implementación de IA en marketing",
-    "metaDesc": "Lleva la IA a tu operación con Mood Agency: diagnóstico, pilotos, integración de herramientas, capacitación y evaluación de calidad.",
+    "desc": "La consultoría de IA de Mood Agency te ayuda a decidir en qué tareas de marketing y ventas conviene usar inteligencia artificial, a probarlo con un piloto y a dejar a tu equipo preparado para usarla con revisión humana. Empezamos por una tarea concreta de tu operación y por los datos que ya tienes.",
+    "metaTitle": "Consultoría de IA para marketing y ventas",
+    "metaDesc": "Consultoría e implementación de IA en Ciudad de México: priorizamos casos de uso, hacemos pilotos, capacitamos a tu equipo y evaluamos la calidad.",
     "deliver": [
       "Diagnóstico y priorización de oportunidades de IA",
       "Pilotos, asistentes e integraciones según el proceso",
@@ -111,7 +116,8 @@
       "Diseñamos asistentes y flujos basados en la información aprobada del negocio y los probamos con ejemplos reales.",
       "Acompañamos al equipo para usar, revisar y mejorar las soluciones, con responsables y criterios de aceptación definidos."
     ],
-    "measurement": "Evaluamos calidad, tiempo de ejecución, costos de uso y adopción antes de ampliar el alcance."
+    "measurement": "Evaluamos calidad, tiempo de ejecución, costos de uso y adopción antes de ampliar el alcance.",
+    "cardDesc": "integramos IA en los procesos, herramientas y capacidades de tu equipo para resolver necesidades concretas del negocio."
   },
   {
     "slug": "posicionamiento-geo",

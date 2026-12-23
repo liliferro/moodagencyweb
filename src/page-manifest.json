@@ -1,8 +1,8 @@
 [
   {
     "path": "/",
-    "title": "Agencia de marketing, IA y tecnología en CDMX",
-    "description": "IA y tecnología integradas en todos los servicios de Mood Agency: estrategia, web, campañas, ecommerce, automatización y SEO/GEO."
+    "title": "Mood Agency: seguimiento comercial con marketing, CRM e IA",
+    "description": "Agencia en Ciudad de México que ordena tu seguimiento comercial con marketing, CRM e inteligencia artificial. Escríbenos por WhatsApp."
   },
   {
     "path": "/servicios/",
@@ -36,8 +36,8 @@
   },
   {
     "path": "/servicios/inteligencia-artificial/",
-    "title": "Consultoría e implementación de IA en marketing",
-    "description": "Lleva la IA a tu operación con Mood Agency: diagnóstico, pilotos, integración de herramientas, capacitación y evaluación de calidad."
+    "title": "Consultoría de IA para marketing y ventas",
+    "description": "Consultoría e implementación de IA en Ciudad de México: priorizamos casos de uso, hacemos pilotos, capacitamos a tu equipo y evaluamos la calidad."
   },
   {
     "path": "/servicios/posicionamiento-geo/",
@@ -161,7 +161,7 @@
   },
   {
     "path": "/blog/prompts-para-prospectar-clientes-b2b/",
-    "title": "20 prompts para prospectar clientes B2B con ChatGPT o Claude",
+    "title": "20 prompts para prospectar clientes con IA",
     "description": "Prompts listos para copiar: definir a tu cliente ideal, investigar empresas, escribir el primer mensaje y preparar la llamada."
   },
   {
@@ -186,8 +186,8 @@
   },
   {
     "path": "/blog/crm-para-empresa-industrial/",
-    "title": "Qué CRM le conviene a una empresa industrial y cómo usarlo",
-    "description": "Cómo elegir un CRM para ventas industriales, las cinco cosas que sí debe hacer y cómo lograr que los vendedores lo llenen."
+    "title": "CRM para empresa industrial: cómo elegirlo y que lo usen",
+    "description": "Qué CRM elegir si vendes por cotización: cinco funciones básicas, preguntas para comparar opciones y cómo lograr que tus vendedores lo usen."
   },
   {
     "path": "/blog/landing-conversacional-con-ia/",
@@ -271,18 +271,18 @@
   },
   {
     "path": "/blog/automatizar-seguimiento-comercial/",
-    "title": "Seguimiento de cotizaciones industriales: rutina en CRM, secuencia de 7 contactos y apoyo con IA",
-    "description": "Organiza responsables, próximas acciones y una secuencia adaptable de seguimiento de cotizaciones industriales, con IA supervisada y criterios de pausa."
+    "title": "Seguimiento de cotizaciones: rutina en CRM, secuencia de 7 contactos y apoyo con IA",
+    "description": "Cómo dar seguimiento a cotizaciones industriales: rutina en CRM, secuencia de 7 contactos con motivo distinto y apoyo de IA con revisión humana."
   },
   {
     "path": "/blog/evaluar-uso-adopcion-crm-ventas-industriales/",
     "title": "Tu equipo tiene CRM: cómo evaluar si realmente lo está usando bien (antes de gastar en otro)",
-    "description": "Evalúa procesos, datos y adopción del CRM antes de cambiar de software. Incluye una matriz de revisión y un plan orientativo de mejora."
+    "description": "Evalúa procesos, datos y adopción del CRM en tu empresa industrial antes de cambiar de software. Incluye una matriz de revisión y un plan orientativo de mejora."
   },
   {
     "path": "/blog/migrar-de-excel-a-crm-empresas-industriales/",
-    "title": "De Excel a CRM: qué ordenar en tu operación industrial antes de migrar los contactos",
-    "description": "Prepara empresas, contactos y cotizaciones para migrar de Excel a un CRM: asociaciones, depuración, permisos, prueba piloto y cambio de sistema."
+    "title": "De Excel a CRM: qué ordenar en tu operación antes de migrar los contactos",
+    "description": "Guía para migrar de Excel a un CRM en una empresa industrial: empresas, contactos y cotizaciones, depuración, permisos, prueba piloto y cambio de sistema."
   },
   {
     "path": "/blog/catalogo-digital-industrial-cotizaciones/",
@@ -296,7 +296,7 @@
   },
   {
     "path": "/blog/como-aparecer-en-chatgpt/",
-    "title": "Cómo trabajar la visibilidad de tu empresa industrial en ChatGPT y búsquedas con IA",
+    "title": "Cómo trabajar la visibilidad de tu empresa en ChatGPT y búsquedas con IA",
     "description": "Qué puedes mejorar y medir para facilitar la visibilidad de tu empresa industrial en ChatGPT y las búsquedas con IA, sin prometer menciones."
   },
   {
